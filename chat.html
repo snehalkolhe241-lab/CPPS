@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Tutor Chat</title>
+</head>
+<body style="text-align:center; font-family:Arial; padding:50px;">
+
+  <h2>Opening AI Tutor…</h2>
+
+  <script>
+    const user = localStorage.getItem("aiTutorUser");
+
+    if (!user) {
+      window.location.href = "login.html";
+    } else {
+      const chatUrl =
+        "https://sk06.app.n8n.cloud/chat/https://sk06.app.n8n.cloud/webhook/74380e7b-b006-4dec-b8a5-c079c9a7a311/chat?user=" +
+        encodeURIComponent(user);
+
+      window.open(chatUrl, "_blank");
+    }
+  </script>
+
+</body>
+</html>
